@@ -1313,6 +1313,7 @@
     "https://e-rocks.com/item/esm1224946/fluorite",
     "https://e-rocks.com/item/esm1224949/cuprite",
     "https://e-rocks.com/item/esm1224958/calcite-duftite",
+    "https://e-rocks.com/item/esm1224968/vivianite",
     "https://e-rocks.com/item/fca1218957/gambatesaite",
     "https://e-rocks.com/item/fca1220644/incomsartorite",
     "https://e-rocks.com/item/fca1220652/laurentthomasite",
@@ -1362,6 +1363,7 @@
     "https://e-rocks.com/item/jwm1222399/benitoite",
     "https://e-rocks.com/item/jwt1090113/fluorite-var-spinel-law-foitite",
     "https://e-rocks.com/item/jwt1144404/aquamarine-limonite-psm-siderite-quartz-hyalite",
+    "https://e-rocks.com/item/jwt1155836/smoky-quartz-fluorite-inclusions",
     "https://e-rocks.com/item/jwt1212315/aquamarine-smoky-quartz",
     "https://e-rocks.com/item/jwt1214706/fluorite",
     "https://e-rocks.com/item/jwt1214730/fluorite-chlorite",
@@ -1387,6 +1389,7 @@
     "https://e-rocks.com/item/jwt1224431/fluorite",
     "https://e-rocks.com/item/jwt1224434/fluorite",
     "https://e-rocks.com/item/jwt1225933/baryte-fluorite",
+    "https://e-rocks.com/item/jwt1225957/fluorite",
     "https://e-rocks.com/item/jwt1225958/fluorite-quartz",
     "https://e-rocks.com/item/jwt1225960/mimetite-dioptase-duftite",
     "https://e-rocks.com/item/jwt1225967/fluorite",
@@ -1587,6 +1590,7 @@
     "https://e-rocks.com/item/tvm1224049/linarite",
     "https://e-rocks.com/item/tvm1224599/meionite-var-wernerite",
     "https://e-rocks.com/item/tvm1225249/k%C3%A4mmererite",
+    "https://e-rocks.com/item/tvm1225493/dolomite-sphalerite",
     "https://e-rocks.com/item/tvm1225695/amethyst-enhydro",
     "https://e-rocks.com/item/tvm1225751/corundum-var-sapphire",
     "https://e-rocks.com/item/tvm1225758/emerald",
@@ -3419,6 +3423,10 @@
     "https://www.quebulfineminerals.com/en/minerals/item/22887",
     "https://www.quebulfineminerals.com/en/minerals/item/22888",
     "https://www.quebulfineminerals.com/en/minerals/item/22889",
+    "https://www.quebulfineminerals.com/en/minerals/item/22890",
+    "https://www.quebulfineminerals.com/en/minerals/item/22891",
+    "https://www.quebulfineminerals.com/en/minerals/item/22892",
+    "https://www.quebulfineminerals.com/en/minerals/item/22893",
     "https://www.spiriferminerals.com/product,14726,Dioptase-TYPE-LOCALITY.html",
     "https://www.spiriferminerals.com/product,18021,Leiteite-TSUMEB!.html",
     "https://www.spiriferminerals.com/product,22520,Agate.html",
@@ -3616,7 +3624,10 @@
     "https://www.spiriferminerals.com/product,27571,Mimetite,-baryte.html",
     "https://www.spiriferminerals.com/product,27572,Beryl-var.-goshenite,-tourmaline.html",
     "https://www.spiriferminerals.com/product,27573,Chrysoberyl-var.-alexandrite-Ex.-J.Praszkier.html",
-    "https://www.spiriferminerals.com/product,27574,Corundum-var.-ruby.html"
+    "https://www.spiriferminerals.com/product,27574,Corundum-var.-ruby.html",
+    "https://www.spiriferminerals.com/product,27575,Plancheite,-quartz.html",
+    "https://www.spiriferminerals.com/product,27576,Chalcopyrite,-baryte-GERMANY.html",
+    "https://www.spiriferminerals.com/product,27577,Wulfenite.html"
   ],
   "first_seen": {
     "https://www.amf7.com/x1009.html": "2026-10-21T23:18:59.315214+00:00",
@@ -7235,6 +7246,17 @@
     "https://e-rocks.com/item/jyj1225063/uraninite": "2026-12-15T16:23:34.198461+00:00",
     "https://www.quebulfineminerals.com/en/minerals/item/22888": "2026-12-15T16:23:34.198461+00:00",
     "https://www.quebulfineminerals.com/en/minerals/item/22887": "2026-12-15T16:23:34.198461+00:00",
-    "https://www.quebulfineminerals.com/en/minerals/item/22889": "2026-12-15T16:23:34.198461+00:00"
+    "https://www.quebulfineminerals.com/en/minerals/item/22889": "2026-12-15T16:23:34.198461+00:00",
+    "https://www.spiriferminerals.com/product,27575,Plancheite,-quartz.html": "2026-12-16T10:03:46.124339+00:00",
+    "https://www.spiriferminerals.com/product,27576,Chalcopyrite,-baryte-GERMANY.html": "2026-12-16T10:03:46.124339+00:00",
+    "https://www.spiriferminerals.com/product,27577,Wulfenite.html": "2026-12-16T10:03:46.124339+00:00",
+    "https://e-rocks.com/item/jwt1155836/smoky-quartz-fluorite-inclusions": "2026-12-16T10:03:46.124339+00:00",
+    "https://e-rocks.com/item/jwt1225957/fluorite": "2026-12-16T10:03:46.124339+00:00",
+    "https://e-rocks.com/item/tvm1225493/dolomite-sphalerite": "2026-12-16T10:03:46.124339+00:00",
+    "https://e-rocks.com/item/esm1224968/vivianite": "2026-12-16T10:03:46.124339+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22890": "2026-12-16T10:03:46.124339+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22891": "2026-12-16T10:03:46.124339+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22893": "2026-12-16T10:03:46.124339+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22892": "2026-12-16T10:03:46.124339+00:00"
   }
 }
