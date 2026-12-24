@@ -1386,6 +1386,7 @@
     "https://e-rocks.com/item/jwk1225947/quartz-chlorite-group-inclusions",
     "https://e-rocks.com/item/jwk1227124/fluorite-quartz",
     "https://e-rocks.com/item/jwk1227126/tourmaline",
+    "https://e-rocks.com/item/jwk1227138/fluorite",
     "https://e-rocks.com/item/jwm1213710/benitoite-neptunite-joaquinite",
     "https://e-rocks.com/item/jwm1213712/copper-silver",
     "https://e-rocks.com/item/jwm1222399/benitoite",
@@ -1471,6 +1472,7 @@
     "https://e-rocks.com/item/jyj1226431/cuprite",
     "https://e-rocks.com/item/jyj1226479/legrandite",
     "https://e-rocks.com/item/jyj1226504/beryl-var-emerald",
+    "https://e-rocks.com/item/jyj1227873/benitoite",
     "https://e-rocks.com/item/jyk1218807/mimetite",
     "https://e-rocks.com/item/jyk1218932/calcite-amethyst",
     "https://e-rocks.com/item/jyk1220342/smithsonite",
@@ -1643,6 +1645,7 @@
     "https://e-rocks.com/item/tvm1226459/fluorite-quartz",
     "https://e-rocks.com/item/tvm1226466/fluorite-sphalerite",
     "https://e-rocks.com/item/tvm1227077/quartz-papagoite-inclusions",
+    "https://e-rocks.com/item/tvm1227089/ferrian-variscite",
     "https://e-rocks.com/item/tvm1227094/calcite-dioptase-inclusions-malachite-duftite",
     "https://e-rocks.com/item/tvm987964/cassiterite",
     "https://e-rocks.com/item/ugo1223627/johachidolite",
@@ -3707,6 +3710,9 @@
     "https://www.quebulfineminerals.com/en/minerals/item/22909",
     "https://www.quebulfineminerals.com/en/minerals/item/22910",
     "https://www.quebulfineminerals.com/en/minerals/item/22911",
+    "https://www.quebulfineminerals.com/en/minerals/item/22912",
+    "https://www.quebulfineminerals.com/en/minerals/item/22913",
+    "https://www.quebulfineminerals.com/en/minerals/item/22914",
     "https://www.spiriferminerals.com/product,14726,Dioptase-TYPE-LOCALITY.html",
     "https://www.spiriferminerals.com/product,18021,Leiteite-TSUMEB!.html",
     "https://www.spiriferminerals.com/product,22520,Agate.html",
@@ -3930,7 +3936,10 @@
     "https://www.spiriferminerals.com/product,27595,Andradite-garnet-USA.html",
     "https://www.spiriferminerals.com/product,27596,Veszelyite,-hemimorphite,-malachite.html",
     "https://www.spiriferminerals.com/product,27597,Rutile,-hematite-EPITAXIAL.html",
-    "https://www.spiriferminerals.com/product,27598,Cobaltaustinite,-calcite-Ex.-Spirifer.html"
+    "https://www.spiriferminerals.com/product,27598,Cobaltaustinite,-calcite-Ex.-Spirifer.html",
+    "https://www.spiriferminerals.com/product,27599,Quartz-Japan-Law-Twin-–-Fairy-Wings.html",
+    "https://www.spiriferminerals.com/product,27600,Beryl-var.-goshenite,-tourmaline.html",
+    "https://www.spiriferminerals.com/product,27601,Hemimorphite-TOP.html"
   ],
   "first_seen": {
     "https://www.amf7.com/x1009.html": "2026-10-21T23:18:59.315214+00:00",
@@ -7863,6 +7872,15 @@
     "https://e-rocks.com/item/ath1226138/chalcophyllite": "2026-12-23T03:03:27.239119+00:00",
     "https://www.quebulfineminerals.com/en/minerals/item/22911": "2026-12-23T03:03:27.239119+00:00",
     "https://www.quebulfineminerals.com/en/minerals/item/22909": "2026-12-23T03:03:27.239119+00:00",
-    "https://www.quebulfineminerals.com/en/minerals/item/22910": "2026-12-23T03:03:27.239119+00:00"
+    "https://www.quebulfineminerals.com/en/minerals/item/22910": "2026-12-23T03:03:27.239119+00:00",
+    "https://www.spiriferminerals.com/product,27599,Quartz-Japan-Law-Twin-–-Fairy-Wings.html": "2026-12-24T02:59:59.557147+00:00",
+    "https://www.spiriferminerals.com/product,27600,Beryl-var.-goshenite,-tourmaline.html": "2026-12-24T02:59:59.557147+00:00",
+    "https://www.spiriferminerals.com/product,27601,Hemimorphite-TOP.html": "2026-12-24T02:59:59.557147+00:00",
+    "https://e-rocks.com/item/jyj1227873/benitoite": "2026-12-24T02:59:59.557147+00:00",
+    "https://e-rocks.com/item/tvm1227089/ferrian-variscite": "2026-12-24T02:59:59.557147+00:00",
+    "https://e-rocks.com/item/jwk1227138/fluorite": "2026-12-24T02:59:59.557147+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22912": "2026-12-24T02:59:59.557147+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22913": "2026-12-24T02:59:59.557147+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22914": "2026-12-24T02:59:59.557147+00:00"
   }
 }
