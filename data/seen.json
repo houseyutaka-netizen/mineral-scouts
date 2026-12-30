@@ -1356,6 +1356,7 @@
     "https://e-rocks.com/item/esm1227689/ettringite",
     "https://e-rocks.com/item/esm1227690/cafarsite",
     "https://e-rocks.com/item/esm1228289/boleite",
+    "https://e-rocks.com/item/esm1228320/uvarovite",
     "https://e-rocks.com/item/fca1218957/gambatesaite",
     "https://e-rocks.com/item/fca1220644/incomsartorite",
     "https://e-rocks.com/item/fca1220652/laurentthomasite",
@@ -1443,6 +1444,8 @@
     "https://e-rocks.com/item/jwt1225967/fluorite",
     "https://e-rocks.com/item/jwt1225977/fluorite-quartz",
     "https://e-rocks.com/item/jwt1226005/fluorite-acanthite-native-bismuth",
+    "https://e-rocks.com/item/jwt1228074/fluorite",
+    "https://e-rocks.com/item/jwt1228156/fluorite-muscovite-psm-microcline",
     "https://e-rocks.com/item/jyj1217292/redcanyonite",
     "https://e-rocks.com/item/jyj1217313/rhodochrosite",
     "https://e-rocks.com/item/jyj1217319/meisserite-belakovskiite",
@@ -1673,6 +1676,7 @@
     "https://e-rocks.com/item/tvm1227094/calcite-dioptase-inclusions-malachite-duftite",
     "https://e-rocks.com/item/tvm1227260/native-silver-dioptase",
     "https://e-rocks.com/item/tvm1227264/ruby",
+    "https://e-rocks.com/item/tvm1227265/quartz",
     "https://e-rocks.com/item/tvm1227266/willemite-calcite",
     "https://e-rocks.com/item/tvm1228221/zincite",
     "https://e-rocks.com/item/tvm1228233/liroconite",
@@ -3848,6 +3852,9 @@
     "https://www.quebulfineminerals.com/en/minerals/item/22920",
     "https://www.quebulfineminerals.com/en/minerals/item/22921",
     "https://www.quebulfineminerals.com/en/minerals/item/22922",
+    "https://www.quebulfineminerals.com/en/minerals/item/22923",
+    "https://www.quebulfineminerals.com/en/minerals/item/22924",
+    "https://www.quebulfineminerals.com/en/minerals/item/22925",
     "https://www.spiriferminerals.com/product,14726,Dioptase-TYPE-LOCALITY.html",
     "https://www.spiriferminerals.com/product,18021,Leiteite-TSUMEB!.html",
     "https://www.spiriferminerals.com/product,22520,Agate.html",
@@ -4089,7 +4096,10 @@
     "https://www.spiriferminerals.com/product,27613,Mimetite,-philipsbornite-TN.html",
     "https://www.spiriferminerals.com/product,27614,Anorthoroselite,-roselite-EPITAXIAL.html",
     "https://www.spiriferminerals.com/product,27615,Fluorite-OKORUSU.html",
-    "https://www.spiriferminerals.com/product,27616,Cerussite,-mimetite.html"
+    "https://www.spiriferminerals.com/product,27616,Cerussite,-mimetite.html",
+    "https://www.spiriferminerals.com/product,27617,Plancheite,-quartz.html",
+    "https://www.spiriferminerals.com/product,27618,Marcasite-GERMANY.html",
+    "https://www.spiriferminerals.com/product,27619,Dioptase,-dolomite,-duftite.html"
   ],
   "first_seen": {
     "https://www.amf7.com/x1009.html": "2026-10-21T23:18:59.315214+00:00",
@@ -8181,6 +8191,16 @@
     "https://e-rocks.com/item/amm1227230/native-gold-paratacamite": "2026-12-29T04:32:33.085599+00:00",
     "https://www.quebulfineminerals.com/en/minerals/item/22922": "2026-12-29T04:32:33.085599+00:00",
     "https://www.quebulfineminerals.com/en/minerals/item/22920": "2026-12-29T04:32:33.085599+00:00",
-    "https://www.quebulfineminerals.com/en/minerals/item/22921": "2026-12-29T04:32:33.085599+00:00"
+    "https://www.quebulfineminerals.com/en/minerals/item/22921": "2026-12-29T04:32:33.085599+00:00",
+    "https://www.spiriferminerals.com/product,27619,Dioptase,-dolomite,-duftite.html": "2026-12-30T03:14:21.220751+00:00",
+    "https://www.spiriferminerals.com/product,27617,Plancheite,-quartz.html": "2026-12-30T03:14:21.220751+00:00",
+    "https://www.spiriferminerals.com/product,27618,Marcasite-GERMANY.html": "2026-12-30T03:14:21.220751+00:00",
+    "https://e-rocks.com/item/jwt1228156/fluorite-muscovite-psm-microcline": "2026-12-30T03:14:21.220751+00:00",
+    "https://e-rocks.com/item/jwt1228074/fluorite": "2026-12-30T03:14:21.220751+00:00",
+    "https://e-rocks.com/item/tvm1227265/quartz": "2026-12-30T03:14:21.220751+00:00",
+    "https://e-rocks.com/item/esm1228320/uvarovite": "2026-12-30T03:14:21.220751+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22925": "2026-12-30T03:14:21.220751+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22924": "2026-12-30T03:14:21.220751+00:00",
+    "https://www.quebulfineminerals.com/en/minerals/item/22923": "2026-12-30T03:14:21.220751+00:00"
   }
 }
