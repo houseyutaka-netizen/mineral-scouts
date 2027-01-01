@@ -1358,6 +1358,7 @@
     "https://e-rocks.com/item/esm1227690/cafarsite",
     "https://e-rocks.com/item/esm1228289/boleite",
     "https://e-rocks.com/item/esm1228320/uvarovite",
+    "https://e-rocks.com/item/esm1229167/cubanite",
     "https://e-rocks.com/item/fca1218957/gambatesaite",
     "https://e-rocks.com/item/fca1220644/incomsartorite",
     "https://e-rocks.com/item/fca1220652/laurentthomasite",
@@ -4111,7 +4112,10 @@
     "https://www.spiriferminerals.com/product,27619,Dioptase,-dolomite,-duftite.html",
     "https://www.spiriferminerals.com/product,27620,Prehnite,-epidote-Ex.-Spirifer.html",
     "https://www.spiriferminerals.com/product,27621,Cerussite.html",
-    "https://www.spiriferminerals.com/product,27622,Mimetite-.html"
+    "https://www.spiriferminerals.com/product,27622,Mimetite-.html",
+    "https://www.spiriferminerals.com/product,27623,Pyrite-.html",
+    "https://www.spiriferminerals.com/product,27624,Wulfenite-Ex.-Spirifer.html",
+    "https://www.spiriferminerals.com/product,27625,Dioptase-TOP.html"
   ],
   "first_seen": {
     "https://www.amf7.com/x1009.html": "2026-10-21T23:18:59.315214+00:00",
@@ -8225,6 +8229,10 @@
     "https://e-rocks.com/item/tvm1225847/tourmaline-lepidolite": "2026-12-31T03:24:21.633089+00:00",
     "https://www.quebulfineminerals.com/en/minerals/item/22926": "2026-12-31T03:24:21.633089+00:00",
     "https://www.quebulfineminerals.com/en/minerals/item/22927": "2026-12-31T03:24:21.633089+00:00",
-    "https://www.quebulfineminerals.com/en/minerals/item/22928": "2026-12-31T03:24:21.633089+00:00"
+    "https://www.quebulfineminerals.com/en/minerals/item/22928": "2026-12-31T03:24:21.633089+00:00",
+    "https://www.spiriferminerals.com/product,27623,Pyrite-.html": "2027-01-01T03:30:27.917230+00:00",
+    "https://www.spiriferminerals.com/product,27624,Wulfenite-Ex.-Spirifer.html": "2027-01-01T03:30:27.917230+00:00",
+    "https://www.spiriferminerals.com/product,27625,Dioptase-TOP.html": "2027-01-01T03:30:27.917230+00:00",
+    "https://e-rocks.com/item/esm1229167/cubanite": "2027-01-01T03:30:27.917230+00:00"
   }
 }
